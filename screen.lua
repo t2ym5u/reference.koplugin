@@ -136,7 +136,10 @@ end
 -- ReferenceScreen
 -- ---------------------------------------------------------------------------
 
-local ReferenceScreen = ScreenBase:extend{}
+local ReferenceScreen = ScreenBase:extend{
+    -- Nothing here follows the shared Display setting: no "Display" entry.
+    display_menu = false,
+}
 
 function ReferenceScreen:init()
     local saved = self.plugin:getSetting("remember_section", true)
